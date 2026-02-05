@@ -1,0 +1,7 @@
+{
+  "name": "Sedekah.online",
+  "description": "Platform fundraising islami yang amanah dan transparan untuk menyalurkan sedekah, zakat, dan wakaf dengan fitur pelacakan progres real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
